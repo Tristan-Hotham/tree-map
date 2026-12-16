@@ -29,10 +29,11 @@ data/fe_points.json and the CSV tables of woodland) contain Forestry Commission
 data (c) Crown copyright and Ordnance Survey data (c) Crown copyright and
 database right 2025; they are released under the Open Government Licence v3.0
 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
-The derived GBIF grids (data/gbif/, world_cells.csv, genera.csv) are released
-under CC BY 4.0; cite GBIF.org (28 October 2026) GBIF occurrence density maps.
+GBIF.org (28 October 2026). GBIF occurrence density maps. CC BY 4.0 covers the author’s original contributions to data/gbif/, world_cells.csv and genera.csv. Publishers retain their source rights. See GBIF-SOURCES.md.
 data/places/world.json contains GeoNames data (CC BY 4.0); data/ctx/world.json
 is from Natural Earth (public domain).
 
 Text, figures, the paper and the collage are released under the Creative
 Commons Attribution 4.0 International licence (CC BY 4.0).
+
+Third-party source terms apply independently. Read LICENCES.md before redistributing.

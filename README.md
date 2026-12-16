@@ -1,5 +1,7 @@
 # What grows where: the trees of Britain and the world
 
+> **Sources and reuse** · GBIF.org (28 October 2026). GBIF occurrence density maps, accessed through the Maps API. The 88 genus grids use counts from multiple publishers. The author’s licence covers original analytical work only. CC BY 4.0 covers Tristan Hotham’s original contributions where he holds the rights. Source material keeps its own terms. Original code is under MIT. See [LICENCES.md](LICENCES.md).
+
 An explorable map of which trees grow where, with two views. **Great Britain**: every National Forest Inventory (NFI) 2024 woodland polygon by interpreted type, a 1 km and 5 km summary of woodland cover and broadleaf/conifer mix, the share of plant records for any of 88 tree genera from GBIF, and the species and planting year of every Forestry England compartment. **The world**: the most recorded and the most typical tree genus in each 0.35 degree cell, any genus on its own, and a map of recording effort. Click anywhere to see what grows there, or search a town, wood, postcode or world city. A "Map layers" panel sets the base map, hills, place names, borders and colour strength.
 
 **Interactive version:** https://tristan-hotham.github.io/tree-map/
@@ -78,12 +80,12 @@ Needs Python 3 with numpy, pandas, scipy, shapely 2, pyproj, Pillow, matplotlib 
 ## Sources and licences
 
 - National Forest Inventory Woodland GB 2024 and Forestry England Subcompartments: © Forestry Commission copyright. Contains Ordnance Survey data © Crown copyright and database right 2025. Open Government Licence v3.
-- GBIF.org (28 October 2026) GBIF occurrence density maps, https://www.gbif.org. Records are published by many institutions under CC0, CC BY 4.0 and CC BY-NC 4.0; only derived grids are shared here, under CC BY 4.0.
+- GBIF.org (28 October 2026) GBIF occurrence density maps, https://www.gbif.org. Records are published by many institutions under CC0, CC BY 4.0 and CC BY-NC 4.0; only summary grids are shared. The author’s contributions are CC BY 4.0. See GBIF-SOURCES.md.
 - Boundaries: Office for National Statistics, contains OS data © Crown copyright and database right (Open Government Licence v3).
 - OS Open Names: contains OS data © Crown copyright and database right 2026 (Open Government Licence v3). GeoNames: CC BY 4.0. Natural Earth: public domain.
 - Hill shading: Terrain Tiles (Mapzen/Tilezen), from SRTM and other public sources. Base map tiles on the page © Esri. Postcode lookups: postcodes.io.
 
-Licences for this repository: code MIT; text and figures CC BY 4.0; data files Open Government Licence v3 where derived from Forestry Commission, ONS or OS data, CC BY 4.0 for the GBIF grids (see `LICENSE`).
+Licences for this repository: code MIT; text and figures CC BY 4.0; data files Open Government Licence v3 where derived from Forestry Commission, ONS or OS data, CC BY 4.0 for the author’s original contributions to the grids only (see `LICENSE`).
 
 ## Citation
 
@@ -94,3 +96,4 @@ Hotham, T. (2026) What grows where: mapping the woodland of Great Britain and th
 I wrote the text, with drafting and editing assistance from Claude (Anthropic), which also helped prepare the analysis code. I reviewed and checked all text and results.
 
 Related: [Ancient trees](https://tristan-hotham.github.io/ancient-trees/) · [blog](https://blog.tristanhotham.com/)
+
