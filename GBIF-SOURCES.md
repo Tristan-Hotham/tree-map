@@ -43,3 +43,17 @@ The [input register](GBIF-INPUTS.csv) links the 91 checked files to their checks
 The 88 distinct taxon keys identify organisms. The saved inputs and repository history provided no complete publisher identifiers or matching occurrence download DOI. Credit GBIF.org as above, cite the study separately, and keep this limitation with the summaries. A new query would describe a different snapshot.
 
 For a new edition, capture a citable GBIF download at collection time where possible. Retain the download citation, query and date, the contributing dataset keys, source citations, licences and counts. For API results with a recoverable dataset list, follow [GBIF’s derived dataset guidance](https://www.gbif.org/citation-guidelines). Cite each new snapshot separately.
+
+## Checking the next edition
+
+Keep GBIF-SNAPSHOT.sha256 as the baseline. The original checksums match the files in the published ZIP. A Windows checkout can change line endings.
+
+Before refreshing the data, save the query, date, download DOI, GBIF dataset list and publisher citations, licences and counts. For API data retain the contributing dataset keys and follow [GBIF’s derived dataset guidance](https://www.gbif.org/citation-guidelines). A new download cannot supply historical credits.
+
+Run python code/check_gbif.py before packaging. The release script also calls it. For changed GBIF inputs, put GBIF-PUBLISHERS.csv in the project root with this header.
+
+    study_file,sha256,doi,access_date,dataset_key,publisher,citation,licence,records,query
+
+Provide one row per revised file, DOI and contributing dataset. Give the relative path, new SHA-256, bare GBIF download or derived dataset DOI, ISO date and dataset UUID. Include the number of contributing records from that dataset and the exact public filters. Exclude private download links, account details and occurrence-level data.
+
+The check covers the files in the baseline and new GBIF inputs in the existing folders. Extend it for new input paths. It checks format and file coverage. Independently verify every publisher, count, licence and DOI against the download. Update GBIF-INPUTS.csv and the taxon index. This check cannot detect a missing publisher within a file or establish permission.

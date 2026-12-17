@@ -51,7 +51,11 @@ for f in ["nations.csv", "counties.csv", "nfi_types.csv", "gb_5km.csv", "gb_10km
           "fe_species.csv", "fe_planting_decades.csv", "results.json"]:
     shutil.copy(os.path.join(DATA, f), ZD)
 zp = os.path.join(ZD, "tree-map_code_and_data.zip")
+from check_gbif import check as check_gbif_sources
+credit_files = check_gbif_sources(ROOT)
 with zipfile.ZipFile(zp, "w", zipfile.ZIP_DEFLATED) as z:
+    for credit in credit_files:
+        z.write(os.path.join(ROOT, credit), "" + credit)
     for p in sorted(glob.glob(os.path.join(ROOT, "code", "*")) + glob.glob(os.path.join(DATA, "**", "*"), recursive=True)):
         if os.path.isdir(p) or "__pycache__" in p or "/tiles/" in p: continue
         z.write(p, os.path.relpath(p, ROOT))
