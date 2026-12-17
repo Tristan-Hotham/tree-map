@@ -27,3 +27,11 @@ The files contain no GBIF occurrence download DOI or complete list of contributi
 ## Study
 
 Tristan Hotham (2026). What Grows Where. [Study record](https://doi.org/10.5281/zenodo.23739844). [Interactive version](https://maps.tristanhotham.com/tree-map/). Source review dated 16 December 2026.
+
+## Verifying the archived summaries
+
+The density grids retain no complete list of contributing datasets. The 88 GBIF keys identify taxa. The study licence covers my original contributions only.
+
+[File checksums](GBIF-SNAPSHOT.sha256) cover 91 input and summary files. They match the bytes in the [Zenodo archive](https://zenodo.org/records/23739845) checked on 17 December 2026. Run **sha256sum -c GBIF-SNAPSHOT.sha256** in the folder containing the extracted data directory. Automatic line-ending conversion can change text checksums.
+
+The checksums identify the exact summaries used here. They cannot establish publisher permissions. For a fresh analysis, save the query filters, UTC retrieval time, dataset keys or DOIs, citations, licence and record count per dataset alongside the results. Use the [GBIF citation guidelines](https://www.gbif.org/citation-guidelines) to cite the new download or derived dataset. Keep that citation separate from this historical snapshot.
