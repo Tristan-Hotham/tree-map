@@ -35,3 +35,11 @@ The density grids retain no complete list of contributing datasets. The 88 GBIF 
 [File checksums](GBIF-SNAPSHOT.sha256) cover 91 input and summary files. They match the bytes in the [Zenodo archive](https://zenodo.org/records/23739845) checked on 17 December 2026. Run **sha256sum -c GBIF-SNAPSHOT.sha256** in the folder containing the extracted data directory. Automatic line-ending conversion can change text checksums.
 
 The checksums identify the exact summaries used here. They cannot establish publisher permissions. For a fresh analysis, save the query filters, UTC retrieval time, dataset keys or DOIs, citations, licence and record count per dataset alongside the results. Use the [GBIF citation guidelines](https://www.gbif.org/citation-guidelines) to cite the new download or derived dataset. Keep that citation separate from this historical snapshot.
+
+## File-level attribution
+
+The [input register](GBIF-INPUTS.csv) links the 91 checked files to their checksums, source service and study archive. Where an input can be tied directly to entries in the taxon index, the register gives the number of linked rows. A blank means there is no direct file-level mapping. Hashes refer to the Zenodo files. Git checkouts can use different line endings. The API links describe the service. See the query notes above for coverage and limitations.
+
+The 88 distinct taxon keys identify organisms. The saved inputs and repository history provided no complete publisher identifiers or matching occurrence download DOI. Credit GBIF.org as above, cite the study separately, and keep this limitation with the summaries. A new query would describe a different snapshot.
+
+For a new edition, capture a citable GBIF download at collection time where possible. Retain the download citation, query and date, the contributing dataset keys, source citations, licences and counts. For API results with a recoverable dataset list, follow [GBIF’s derived dataset guidance](https://www.gbif.org/citation-guidelines). Cite each new snapshot separately.

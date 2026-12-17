@@ -97,3 +97,4 @@ I wrote the text, with drafting and editing assistance from Claude (Anthropic), 
 
 Related: [Ancient trees](https://tristan-hotham.github.io/ancient-trees/) · [blog](https://blog.tristanhotham.com/)
 
+[GBIF input register](GBIF-INPUTS.csv) · [Source citations and limits](GBIF-SOURCES.md). Include these with the archived summaries. The historical publisher list is incomplete.

@@ -55,7 +55,7 @@ with zipfile.ZipFile(zp, "w", zipfile.ZIP_DEFLATED) as z:
     for p in sorted(glob.glob(os.path.join(ROOT, "code", "*")) + glob.glob(os.path.join(DATA, "**", "*"), recursive=True)):
         if os.path.isdir(p) or "__pycache__" in p or "/tiles/" in p: continue
         z.write(p, os.path.relpath(p, ROOT))
-    for f in ["README.md", "LICENSE"]:
+    for f in ["README.md", "LICENSE", "LICENCES.md", "GBIF-SOURCES.md", "GBIF-KEYS.csv", "GBIF-SNAPSHOT.sha256", "GBIF-INPUTS.csv"]:
         z.write(os.path.join(ROOT, f), f)
 tex = open(os.path.join(REL, "paper", "Hotham_What_Grows_Where.tex"), encoding="utf-8").read()
 ab = re.search(r"\\textbf\{Abstract\}\\end\{center\}\n(.*?)\n\n\\textbf\{Keywords", tex, re.S).group(1)
